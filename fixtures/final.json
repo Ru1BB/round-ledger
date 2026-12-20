@@ -1,0 +1,13 @@
+[
+  {"kind":"play","attempt":"a1","sides":["amber","blue"],"kills":[["first",0]],"winner":0},
+  {"kind":"play","attempt":"a2","sides":["amber","blue"],"kills":[],"winner":1},
+  {"kind":"play","attempt":"a3","sides":["blue","amber"],"kills":[["ace",0]],"winner":0},
+  {"kind":"play","attempt":"a4","sides":["blue","amber"],"kills":[["clutch",0]],"winner":0},
+  {"kind":"rewind","to":"a4"},
+  {"kind":"play","attempt":"b4","sides":["blue","amber"],"kills":[["clutch",1]],"winner":1},
+  {"kind":"rewind","to":"a3"},
+  {"kind":"play","attempt":"c3","sides":["blue","amber"],"kills":[["ace",1],["trade",0]],"winner":1},
+  {"kind":"play","attempt":"c4","sides":["blue","amber"],"kills":[["retake",0]],"winner":0},
+  {"kind":"play","attempt":"ot1","sides":["amber","blue"],"kills":[["hold",0],["close",1]],"winner":1},
+  {"kind":"seal"}
+]

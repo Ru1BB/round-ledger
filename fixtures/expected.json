@@ -1,0 +1,19 @@
+{
+  "score": {"amber": 2, "blue": 3},
+  "rounds": [
+    {"round": 1, "attempt": "a1", "winner": "amber"},
+    {"round": 2, "attempt": "a2", "winner": "blue"},
+    {"round": 3, "attempt": "c3", "winner": "amber"},
+    {"round": 4, "attempt": "c4", "winner": "blue"},
+    {"round": 5, "attempt": "ot1", "winner": "blue"}
+  ],
+  "clips": [
+    {"round": 1, "attempt": "a1", "kill": "first", "team": "amber"},
+    {"round": 3, "attempt": "c3", "kill": "ace", "team": "amber"},
+    {"round": 3, "attempt": "c3", "kill": "trade", "team": "blue"},
+    {"round": 4, "attempt": "c4", "kill": "retake", "team": "blue"},
+    {"round": 5, "attempt": "ot1", "kill": "hold", "team": "amber"},
+    {"round": 5, "attempt": "ot1", "kill": "close", "team": "blue"}
+  ],
+  "voided": ["a3", "a4", "b4"]
+}

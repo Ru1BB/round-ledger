@@ -1,0 +1,8 @@
+[
+  {"kind":"play","attempt":"a1","sides":["amber","blue"],"kills":[],"winner":0},
+  {"kind":"play","attempt":"a2","sides":["amber","blue"],"kills":[],"winner":1},
+  {"kind":"rewind","to":"a2"},
+  {"kind":"play","attempt":"b2","sides":["blue","amber"],"kills":[],"winner":1},
+  {"kind":"rewind","to":"a2"},
+  {"kind":"seal"}
+]
