@@ -69,3 +69,5 @@ A successful receipt establishes that the query and authorization decision repla
 ## Submission and license
 
 Lane 3 entry for the [Knolo Open-Source Challenge](https://github.com/HiveForensics-AI/knolo-core/issues/294). OpenAI Codex produced and tested the original pack, synthetic examples, reference code and documentation with the entrant's authorization. This entry may receive a prize. The repository is released under [Apache-2.0](LICENSE). Dependencies retain their own licenses.
+
+The [pinned challenge entry](https://github.com/Ru1BB/round-ledger/tree/aae5ddcda94f75394895f3de6a550e409c8d12f8) remains available under [Apache-2.0](LICENSE). For original work owned by Ru1BB, you may alternatively choose [MITNC-1.1](LICENSE-MITNC). This option adds no conditions to use under Apache-2.0.
